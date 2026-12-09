@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.className += ' js';</script>
+<title>رويال للأثاث | أثاث مكتبي وفندقي ومنزلي بالرياض</title>
+<meta name="description" content="شركة رويال للأثاث المكتبي والفندقي والمنزلي بالرياض. مكاتب وكراسي وخزائن ودواليب وطاولات، جملة وتجزئة، وتأثيث مشاريع الفنادق والمكاتب والشركات بجميع أنحاء المملكة.">
+<meta property="og:title" content="رويال للأثاث | أثاث مكتبي وفندقي ومنزلي">
+<meta property="og:description" content="جملة وتجزئة، تفصيل على المقاس، وتوصيل وتركيب لكل المملكة.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#191310;
+    --walnut:#3b2a20;
+    --walnut-2:#2a1d15;
+    --sand:#f3ece2;
+    --cream:#fdfaf5;
+    --brass:#b98b4e;
+    --brass-soft:#d8b483;
+    --line:rgba(59,42,32,.14);
+    --shadow:0 18px 50px -24px rgba(25,19,16,.45);
+    --radius:18px;
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Tajawal',system-ui,sans-serif;
+    font-weight:400;
+    line-height:1.8;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:'Amiri',serif;font-weight:700;line-height:1.3;margin:0}
+  p{margin:0}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:22px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:.82rem;letter-spacing:.02em;color:var(--brass);
+    font-weight:700;margin-bottom:14px;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--brass);display:block}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:14px 26px;border-radius:999px;font-weight:700;font-size:.98rem;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    border:1px solid transparent;cursor:pointer;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:#1f7a4d;color:#fff;box-shadow:0 12px 28px -14px rgba(31,122,77,.9)}
+  .btn-wa:hover{background:#186741}
+  .btn-ghost{border-color:var(--line);color:var(--walnut);background:transparent}
+  .btn-ghost:hover{background:rgba(59,42,32,.05)}
+
+  /* header */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(253,250,245,.88);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;height:74px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand-mark{
+    width:42px;height:42px;border-radius:12px;flex:0 0 auto;
+    background:linear-gradient(145deg,var(--walnut),var(--walnut-2));
+    display:grid;place-items:center;color:var(--brass-soft);
+    font-family:'Amiri',serif;font-size:1.35rem;font-weight:700;
+    box-shadow:inset 0 0 0 1px rgba(216,180,131,.35);
+  }
+  .brand-text b{display:block;font-family:'Amiri',serif;font-size:1.15rem;line-height:1.2}
+  .brand-text span{font-size:.74rem;color:rgba(25,19,16,.6);letter-spacing:.03em}
+  .nav-links{display:flex;align-items:center;gap:26px;font-size:.94rem;font-weight:500}
+  .nav-links a{position:relative;padding-block:6px;color:rgba(25,19,16,.78)}
+  .nav-links a::after{
+    content:"";position:absolute;inset-inline-start:0;bottom:0;height:1px;width:0;
+    background:var(--brass);transition:width .22s ease;
+  }
+  .nav-links a:hover{color:var(--ink)}
+  .nav-links a:hover::after{width:100%}
+  .nav-cta{display:flex;align-items:center;gap:10px}
+  .burger{display:none;background:none;border:1px solid var(--line);border-radius:12px;width:44px;height:44px;cursor:pointer}
+  .burger span{display:block;width:18px;height:1.6px;background:var(--walnut);margin:4px auto;transition:.2s}
+  .drawer{
+    display:none;border-top:1px solid var(--line);background:var(--cream);
+  }
+  .drawer.open{display:block}
+  .drawer a{display:block;padding:14px 22px;border-bottom:1px solid var(--line);font-weight:500}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;background:
+    radial-gradient(1200px 520px at 85% -10%, rgba(185,139,78,.18), transparent 60%),
+    linear-gradient(180deg,var(--sand),var(--cream) 70%);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center;
+    padding-block:clamp(46px,7vw,92px);
+  }
+  .hero h1{font-size:clamp(2.2rem,4.6vw,3.7rem);letter-spacing:-.01em}
+  .hero h1 em{font-style:normal;color:var(--brass);position:relative;white-space:nowrap}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:rgba(25,19,16,.72);max-width:46ch;margin-top:18px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .hero-facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+  .hero-facts div{display:flex;align-items:center;gap:9px;font-size:.9rem;color:rgba(25,19,16,.72)}
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--brass);flex:0 0 auto}
+  .hero-media{position:relative}
+  .hero-media img{border-radius:calc(var(--radius) + 6px);box-shadow:var(--shadow);aspect-ratio:4/4.4;object-fit:cover;width:100%}
+  .hero-media::after{
+    content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--brass-soft);
+    border-radius:calc(var(--radius) + 6px);z-index:-1;
+  }
+  .hero-badge{
+    position:absolute;inset-inline-start:-14px;bottom:26px;
+    background:var(--cream);border:1px solid var(--line);border-radius:14px;
+    padding:14px 18px;box-shadow:var(--shadow);max-width:210px;
+  }
+  .hero-badge b{display:block;font-family:'Amiri',serif;font-size:1.05rem}
+  .hero-badge span{font-size:.8rem;color:rgba(25,19,16,.6)}
+
+  /* sections */
+  section{padding-block:clamp(56px,7vw,96px)}
+  .section-head{max-width:62ch;margin-bottom:clamp(30px,4vw,52px)}
+  .section-head h2{font-size:clamp(1.7rem,3.2vw,2.5rem)}
+  .section-head p{color:rgba(25,19,16,.68);margin-top:14px}
+
+  /* categories */
+  .cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .cat{
+    position:relative;border-radius:var(--radius);overflow:hidden;
+    background:var(--walnut);aspect-ratio:3/4.1;box-shadow:var(--shadow);
+  }
+  .cat img{width:100%;height:100%;object-fit:cover;opacity:.92;transition:transform .6s ease}
+  .cat:hover img{transform:scale(1.05)}
+  .cat-body{
+    position:absolute;inset:auto 0 0 0;padding:20px 18px;
+    background:linear-gradient(0deg,rgba(20,14,10,.92),rgba(20,14,10,.35) 60%,transparent);
+    color:#fff;
+  }
+  .cat-body h3{font-size:1.18rem;margin-bottom:4px}
+  .cat-body p{font-size:.83rem;color:rgba(255,255,255,.78);line-height:1.6}
+
+  /* projects band */
+  .band{background:var(--walnut);color:var(--cream);border-radius:26px;overflow:hidden}
+  .band-grid{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+  .band-text{padding:clamp(30px,4.5vw,58px)}
+  .band-text h2{font-size:clamp(1.6rem,3vw,2.3rem);color:#fff}
+  .band-text p{color:rgba(253,250,245,.76);margin-top:14px}
+  .band-list{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+  .band-list li{display:flex;gap:12px;align-items:flex-start;font-size:.96rem;color:rgba(253,250,245,.9)}
+  .band-list li::before{
+    content:"";width:7px;height:7px;margin-top:9px;border-radius:50%;
+    background:var(--brass-soft);flex:0 0 auto;
+  }
+  .band-media{min-height:320px}
+  .band-media img{width:100%;height:100%;object-fit:cover;opacity:.95}
+
+  /* why */
+  .why{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .why-item{padding-top:22px;border-top:2px solid var(--line)}
+  .why-item b.num{
+    font-family:'Amiri',serif;font-size:1.5rem;color:var(--brass);
+    display:block;margin-bottom:8px;
+  }
+  .why-item h3{font-size:1.1rem;margin-bottom:6px}
+  .why-item p{font-size:.9rem;color:rgba(25,19,16,.66)}
+
+  /* gallery */
+  .gal{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:16px}
+  .gal figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .gal figure:hover img{transform:scale(1.04)}
+  .gal .g1{grid-row:span 2}
+
+  /* review */
+  .review{
+    display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;
+    background:var(--sand);border-radius:24px;padding:clamp(26px,4vw,44px);
+  }
+  .review-score{text-align:center;padding-inline-end:26px;border-inline-end:1px solid rgba(59,42,32,.16)}
+  .review-score b{font-family:'Amiri',serif;font-size:2.6rem;display:block;line-height:1}
+  .review-score span{font-size:.8rem;color:rgba(25,19,16,.6)}
+  .review blockquote{margin:0;font-size:clamp(1rem,1.7vw,1.2rem);line-height:1.9;color:var(--walnut)}
+  .review cite{display:block;margin-top:12px;font-size:.82rem;color:rgba(25,19,16,.55);font-style:normal}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .step{background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .step b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;
+    background:var(--walnut);color:var(--brass-soft);font-family:'Amiri',serif;margin-bottom:14px}
+  .step h3{font-size:1.08rem;margin-bottom:6px}
+  .step p{font-size:.9rem;color:rgba(25,19,16,.66)}
+
+  /* contact */
+  .contact{background:var(--walnut);color:var(--cream)}
+  .contact .wrap{padding-block:clamp(50px,6vw,84px)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:start}
+  .contact h2{font-size:clamp(1.7rem,3.2vw,2.4rem);color:#fff}
+  .contact p.lead{color:rgba(253,250,245,.75);margin-top:14px;max-width:44ch}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+  .btn-outline-light{border-color:rgba(253,250,245,.4);color:#fff}
+  .btn-outline-light:hover{background:rgba(253,250,245,.1)}
+  .info{display:grid;gap:18px}
+  .info-row{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;
+    padding-bottom:16px;border-bottom:1px solid rgba(253,250,245,.14)}
+  .info-row:last-child{border-bottom:0;padding-bottom:0}
+  .info-ico{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+    background:rgba(253,250,245,.09);color:var(--brass-soft);flex:0 0 auto}
+  .info-row b{display:block;font-size:.92rem;color:#fff;font-weight:700}
+  .info-row span{font-size:.88rem;color:rgba(253,250,245,.7);line-height:1.7}
+  .info-row a:hover{color:var(--brass-soft)}
+  .branches{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .chip{font-size:.78rem;padding:5px 11px;border-radius:999px;background:rgba(253,250,245,.1);color:rgba(253,250,245,.85)}
+
+  footer{background:var(--walnut-2);color:rgba(253,250,245,.6);padding-block:26px;font-size:.82rem}
+  .foot{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+
+  .float-wa{
+    position:fixed;inset-inline-start:20px;bottom:20px;z-index:60;
+    width:56px;height:56px;border-radius:50%;background:#1f7a4d;color:#fff;
+    display:grid;place-items:center;box-shadow:0 16px 34px -12px rgba(31,122,77,.9);
+    transition:transform .2s ease;
+  }
+  .float-wa:hover{transform:scale(1.06)}
+
+  html.js .reveal{opacity:0;transform:translateY(18px)}
+  .reveal{transition:opacity .7s ease,transform .7s ease}
+  html.js .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:1000px){
+    .cats{grid-template-columns:repeat(2,1fr)}
+    .why{grid-template-columns:repeat(2,1fr)}
+    .gal{grid-template-columns:1fr 1fr}
+    .gal .g1{grid-row:auto;grid-column:span 2}
+    .hero-grid{grid-template-columns:1fr;gap:38px}
+    .hero-media img{aspect-ratio:4/3}
+    .hero-media::after{display:none}
+    .band-grid{grid-template-columns:1fr}
+    .band-media{min-height:260px;order:-1}
+    .contact-grid{grid-template-columns:1fr;gap:34px}
+    .steps{grid-template-columns:1fr}
+    .nav-links{display:none}
+    .burger{display:block}
+    .nav-cta .btn{padding:11px 18px;font-size:.9rem}
+  }
+  @media (max-width:560px){
+    .cats{grid-template-columns:1fr}
+    .cat{aspect-ratio:4/3}
+    .review{grid-template-columns:1fr;gap:18px}
+    .review-score{border-inline-end:0;padding-inline-end:0;border-bottom:1px solid rgba(59,42,32,.16);padding-bottom:16px}
+    .gal{grid-template-columns:1fr}
+    .gal .g1{grid-column:auto}
+    .brand-text span{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark">R</span>
+      <span class="brand-text">
+        <b>رويال للأثاث</b>
+        <span>مكتبي · فندقي · منزلي</span>
+      </span>
+    </a>
+    <nav class="nav-links">
+      <a href="#cats">الأقسام</a>
+      <a href="#projects">تجهيز المشاريع</a>
+      <a href="#why">ليش رويال</a>
+      <a href="#gallery">المعرض</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-wa" href="https://wa.me/966538885684?text=السلام عليكم، أبغى أعرف عن الأثاث المتوفر عندكم" target="_blank" rel="noopener">واتساب</a>
+      <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="drawer" id="drawer">
+    <a href="#cats">الأقسام</a>
+    <a href="#projects">تجهيز المشاريع</a>
+    <a href="#why">ليش رويال</a>
+    <a href="#gallery">المعرض</a>
+    <a href="#contact">تواصل</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">الرياض · السلي والحراج القديم · حفر الباطن</span>
+        <h1>أثاث يعيش معك<br><em>سنوات مو موسم</em></h1>
+        <p class="lead">
+          مكاتب وكراسي وخزائن ودواليب وطاولات، جملة وتجزئة، وتأثيث كامل للمشاريع والفنادق والشركات.
+          نختار الخشب والتشطيب قبل السعر، ونسلّم وتركّب على الموقع.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-wa" href="https://wa.me/966538885684?text=السلام عليكم، عندي مشروع تأثيث وأحتاج عرض سعر" target="_blank" rel="noopener">اطلب عرض سعر</a>
+          <a class="btn btn-ghost" href="#cats">شوف الأقسام</a>
+        </div>
+        <div class="hero-facts">
+          <div><span class="dot"></span> بيع جملة وتجزئة</div>
+          <div><span class="dot"></span> تفصيل على المقاس</div>
+          <div><span class="dot"></span> توصيل لكل المملكة</div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="1-f-hero.jpg" alt="معرض رويال للأثاث — صالة عرض الأثاث المكتبي والفندقي" loading="eager">
+        <div class="hero-badge">
+          <b>تأثيث مشروع كامل؟</b>
+          <span>نستلم من المقاسات للتسليم والتركيب.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cats">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">الأقسام</span>
+        <h2>كل اللي يحتاجه المكتب والفندق والبيت</h2>
+        <p>قائمة ثابتة في المعرض، ومعاها تفصيل على المقاس إذا كان المشروع يحتاج مقاسات خاصة.</p>
+      </div>
+      <div class="cats">
+        <a class="cat reveal" href="https://wa.me/966538885684?text=السلام عليكم، أبغى أعرف عن المكاتب والكراسي المكتبية" target="_blank" rel="noopener">
+          <img src="2-f-office.jpg" alt="مكاتب وكراسي مكتبية">
+          <div class="cat-body">
+            <h3>مكاتب وكراسي</h3>
+            <p>مكاتب تنفيذية وإدارية، كراسي دوارة واجتماعات، وحدات عمل للمكاتب المفتوحة.</p>
+          </div>
+        </a>
+        <a class="cat reveal" href="https://wa.me/966538885684?text=السلام عليكم، أبغى أعرف عن الخزائن والدواليب" target="_blank" rel="noopener">
+          <img src="3-f-hotel.jpg" alt="خزائن ودواليب">
+          <div class="cat-body">
+            <h3>خزائن ودواليب</h3>
+            <p>خزائن ملفات، دواليب ملابس، ووحدات تخزين بمقاسات تناسب المساحة.</p>
+          </div>
+        </a>
+        <a class="cat reveal" href="https://wa.me/966538885684?text=السلام عليكم، أبغى أعرف عن الطاولات" target="_blank" rel="noopener">
+          <img src="4-f-dining.jpg" alt="طاولات">
+          <div class="cat-body">
+            <h3>طاولات</h3>
+            <p>طاولات اجتماعات وطعام وطاولات جانبية، بخشب طبيعي أو تشطيب عملي.</p>
+          </div>
+        </a>
+        <a class="cat reveal" href="https://wa.me/966538885684?text=السلام عليكم، أبغى أعرف عن الأثاث الفندقي والمنزلي" target="_blank" rel="noopener">
+          <img src="1-f-hero.jpg" alt="أثاث فندقي ومنزلي">
+          <div class="cat-body">
+            <h3>فندقي ومنزلي</h3>
+            <p>غرف نوم فندقية، جلسات لوبي، ومفروشات كاملة للشقق المفروشة.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="band reveal">
+        <div class="band-grid">
+          <div class="band-text">
+            <span class="eyebrow" style="color:var(--brass-soft)">تجهيز المشاريع</span>
+            <h2>من أول قطعة لآخر قطعة، بفاتورة واحدة</h2>
+            <p>
+              نجهز المشروع كامل بدل ما تدور على أكثر من مورد. ترسل المخطط أو عدد الغرف،
+              ونرجع لك بعرض سعر مجمّع بالمقاسات والتشطيبات.
+            </p>
+            <ul class="band-list">
+              <li>فنادق وشقق مفروشة: غرف نوم، لوبي، وممرات</li>
+              <li>مكاتب وشركات: مكاتب عمل، قاعات اجتماعات، استقبال</li>
+              <li>صالات ومناسبات: كراسي وطاولات بأعداد كبيرة</li>
+              <li>توصيل وتركيب على الموقع بجميع مناطق المملكة</li>
+            </ul>
+            <div class="hero-actions" style="margin-top:28px">
+              <a class="btn btn-wa" href="https://wa.me/966538885684?text=السلام عليكم، عندي مشروع وأحتاج تسعيرة تأثيث كامل" target="_blank" rel="noopener">ابعت تفاصيل مشروعك</a>
+            </div>
+          </div>
+          <div class="band-media">
+            <img src="3-f-hotel.jpg" alt="تأثيث لوبي فندقي">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">ليش رويال</span>
+        <h2>أربعة أشياء تفرق بعد سنة من الاستخدام</h2>
+      </div>
+      <div class="why">
+        <div class="why-item reveal">
+          <b class="num">٠١</b>
+          <h3>سعر الجملة</h3>
+          <p>نشتري ونورد، فالفرق في السعر يبان واضح لما تكون الكمية كبيرة.</p>
+        </div>
+        <div class="why-item reveal">
+          <b class="num">٠٢</b>
+          <h3>تفصيل على المقاس</h3>
+          <p>المقاسات الضيقة والزوايا الغريبة ما تكون مشكلة، نعملها على قياس المكان.</p>
+        </div>
+        <div class="why-item reveal">
+          <b class="num">٠٣</b>
+          <h3>خشب وتشطيب صادقين</h3>
+          <p>نوضح لك نوع الخشب والتشطيب قبل الطلب، عشان تعرف على أيش تدفع.</p>
+        </div>
+        <div class="why-item reveal">
+          <b class="num">٠٤</b>
+          <h3>توصيل وتركيب</h3>
+          <p>نجهز ونوصل ونركب، وتستلم المكان جاهز مو كراتين.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">المعرض</span>
+        <h2>شغل من داخل المعرض</h2>
+        <p>صور توضيحية من أقسام المعرض. للأسعار والمقاسات المتوفرة الآن، تواصل واتساب.</p>
+      </div>
+      <div class="gal">
+        <figure class="g1 reveal"><img src="1-f-hero.jpg" alt="صالة عرض الأثاث"></figure>
+        <figure class="reveal"><img src="2-f-office.jpg" alt="مكتب تنفيذي وكرسي"></figure>
+        <figure class="reveal"><img src="4-f-dining.jpg" alt="طاولة طعام وكراسي"></figure>
+        <figure class="reveal" style="grid-column:span 2"><img src="3-f-hotel.jpg" alt="جلسة لوبي فندقي"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="review reveal">
+        <div class="review-score">
+          <b>٩</b>
+          <span>تقييمات على خرائط جوجل</span>
+        </div>
+        <div>
+          <blockquote>«بكل أمانة المحل جميل وأنيق وأصحاب المحل تعاملهم رائع جدًا ومتعاونين»</blockquote>
+          <cite>من تقييمات العملاء على خرائط جوجل — رويال للأثاث، الرياض</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">كيف نشتغل</span>
+        <h2>ثلاث خطوات وتستلم</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <b>١</b>
+          <h3>ترسل لنا المطلوب</h3>
+          <p>صورة المكان أو المقاسات أو عدد الغرف، وقول لنا الميزانية التقريبية.</p>
+        </div>
+        <div class="step reveal">
+          <b>٢</b>
+          <h3>نرجع لك بعرض سعر</h3>
+          <p>قائمة مفصلة بالقطع والتشطيب والسعر، وتعديل عليها لين ترتاح.</p>
+        </div>
+        <div class="step reveal">
+          <b>٣</b>
+          <h3>توصيل وتركيب</h3>
+          <p>نجهز الطلب ونوصله ونركبه، ونبقى موجودين لأي ملاحظة بعده.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div>
+          <span class="eyebrow" style="color:var(--brass-soft)">تواصل</span>
+          <h2>قول لنا عن المكان ونحن نحسبها لك</h2>
+          <p class="lead">
+            أسرع طريقة واتساب: ارسل صورة أو مقاس وبنرد عليك بعرض سعر واضح.
+            تفضل تزورنا؟ عندك فرعين في الرياض وحفر الباطن.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-wa" href="https://wa.me/966538885684?text=السلام عليكم، أبغى عرض سعر للأثاث" target="_blank" rel="noopener">راسلنا على واتساب</a>
+            <a class="btn btn-outline-light" href="tel:+966538885684">اتصل: ٠٥٣ ٨٨٨ ٥٦٨٤</a>
+          </div>
+          <div class="branches">
+            <span class="chip">الرياض — السلي</span>
+            <span class="chip">الرياض — الحراج القديم</span>
+            <span class="chip">حفر الباطن</span>
+          </div>
+        </div>
+        <div class="info">
+          <div class="info-row">
+            <span class="info-ico">☎</span>
+            <div>
+              <b>الجوال وواتساب</b>
+              <span><a href="tel:+966538885684">٠٥٣ ٨٨٨ ٥٦٨٤</a></span>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-ico">⌂</span>
+            <div>
+              <b>الفروع</b>
+              <span>الرياض: السلي والحراج القديم · حفر الباطن</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-ico">◷</span>
+            <div>
+              <b>أوقات العمل</b>
+              <span>السبت – الخميس: ٨:٠٠ ص – ١:٠٠ م ، ٣:٠٠ م – ١١:٠٠ م<br>الجمعة: ٤:٠٠ م – ١١:٠٠ م</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="info-ico">✉</span>
+            <div>
+              <b>الإيميل</b>
+              <span><a href="mailto:royalfurniture.riyadh@gmail.com">royalfurniture.riyadh@gmail.com</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="yr">2026</span> شركة رويال للأثاث المكتبي والفندقي والمنزلي — الرياض</span>
+    <span>جملة وتجزئة · تأثيث مشاريع · توصيل لكل المملكة</span>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/966538885684?text=السلام عليكم، أبغى أستفسر عن الأثاث" target="_blank" rel="noopener" aria-label="واتساب">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.93-1.16-4.77-4.18-4.91-4.37-.14-.19-1.16-1.55-1.16-2.95s.73-2.09 1-2.38c.26-.29.58-.36.77-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.8 1.98.87 2.12.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.58.17.29.75 1.23 1.6 1.99 1.1.98 2.02 1.28 2.31 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.66.78 1.94.92.29.14.48.21.55.33.07.12.07.7-.17 1.38z"/></svg>
+</a>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var burger = document.getElementById('burger'), drawer = document.getElementById('drawer');
+  burger.addEventListener('click', function(){
+    var open = drawer.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  drawer.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){ drawer.classList.remove('open'); });
+  });
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:.08});
+    items.forEach(function(el){ io.observe(el); });
+  }
+  setTimeout(function(){ items.forEach(function(el){ el.classList.add('in'); }); }, 1200);
+</script>
+</body>
+</html>
